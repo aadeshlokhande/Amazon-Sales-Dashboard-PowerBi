@@ -70,7 +70,6 @@ This dashboard helps answer questions such as:
 
 - **Microsoft Power BI**
 - **Power Query**
-- **DAX**
 - **Data Visualization**
 - **Data Cleaning & Transformation**
 
@@ -122,18 +121,11 @@ Based on the dashboard view:
 ```text
 Amazon-Sales-PowerBI/
 │
-├── README.md
-├── Amazon_Sales_Dashboard.pbix
-│
-├── screenshots/
-│   └── dashboard-overview.png
-│
-├── dataset/
-│   └── amazon_sales.csv
-│
-└── documentation/
-    ├── data-model.png
-    └── dax-measures.md
+├── Amazon-Logo.png
+├── Amazon-Sales-Report.pbix
+├── Amazon-Sales-Report-20K-Rows.xlsx
+├── Dashboard Screenshot.png
+└── README.md
 ```
 
 > You can simplify the structure if you don't want to share the dataset or supporting documentation.
@@ -163,7 +155,6 @@ For a public GitHub portfolio, use a **public dataset, anonymized dataset, or sa
 - Data Cleaning
 - Data Transformation
 - Power Query
-- DAX Measures
 - KPI Development
 - Interactive Dashboard Design
 - Business Data Analysis
